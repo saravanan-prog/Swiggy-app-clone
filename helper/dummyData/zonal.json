@@ -1,0 +1,29 @@
+[
+    {
+        "zonalName":"Velachery-region-1",
+        "ZonalList" : [
+               "Tansi nagar",
+               "100-fit-road",
+               "Dhandeshwaram"
+
+        ]
+    },
+    {
+        "zonalName":"Velachery-region-2",
+        "ZonalList" : [
+               "Phonix-mhall",
+               "Gandhi nagar",
+               "vembuliamman nagar"
+
+        ]
+    },
+    {
+        "zonalName":"Velachery-region-3",
+        "ZonalList" : [
+               "Railway station",
+               "venketaswara nagar",
+               "pallikarani entrance"
+
+        ]
+    }
+]
